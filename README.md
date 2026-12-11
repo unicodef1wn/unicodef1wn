@@ -9,14 +9,23 @@ Interested in **AI tools & agents**. Building developer utilities and **automati
 
 ### Open Source
 
-- [**grokbot-field-notes**](https://github.com/unicodef1wn/grokbot-field-notes) [![Stars](https://img.shields.io/github/stars/unicodef1wn/grokbot-field-notes?style=flat-square&label=%E2%98%85&color=F7F7F9&labelColor=F7F7F9)](https://github.com/unicodef1wn/grokbot-field-notes) — Rules, playbooks, 69 bot roles, 24-page guide & drop-in AGENTS.md from xAI Grok Bot's 72h build.
-- [**lauren-poteto-rules**](https://github.com/unicodef1wn/lauren-poteto-rules) [![Stars](https://img.shields.io/github/stars/unicodef1wn/lauren-poteto-rules?style=flat-square&label=%E2%98%85&color=F7F7F9&labelColor=F7F7F9)](https://github.com/unicodef1wn/lauren-poteto-rules) — Portable engineering skill for coding agents enforcing evidence-based diagnosis & runtime verification.
+<p align="left">
+  <a href="https://github.com/unicodef1wn/grokbot-field-notes"><img src="./assets/oss-grokbot.svg" width="88%" align="center" alt="grokbot-field-notes" /></a>
+  <a href="https://github.com/unicodef1wn/grokbot-field-notes"><img src="https://img.shields.io/github/stars/unicodef1wn/grokbot-field-notes?style=flat-square&label=%E2%98%85&color=F7F7F9&labelColor=F7F7F9" align="center" alt="Stars" /></a><br />
+  <a href="https://github.com/unicodef1wn/lauren-poteto-rules"><img src="./assets/oss-lauren.svg" width="88%" align="center" alt="lauren-poteto-rules" /></a>
+  <a href="https://github.com/unicodef1wn/lauren-poteto-rules"><img src="https://img.shields.io/github/stars/unicodef1wn/lauren-poteto-rules?style=flat-square&label=%E2%98%85&color=F7F7F9&labelColor=F7F7F9" align="center" alt="Stars" /></a>
+</p>
 
 ### Recognition
 
-- **Opinion Builders Program** — **$2,000 grant** (Phase 2 Top Genesis Builder Track)
-- **Solana Graveyard Hackathon** — **2nd Place** (Torque Loyalty Track)
+<p align="left">
+  <img src="./assets/recognition.svg" width="100%" alt="Recognition" />
+</p>
 
----
-
-[X @unicodef1wn](https://x.com/unicodef1wn) &nbsp;·&nbsp; [Telegram @unicodeunicode](https://t.me/unicodeunicode) &nbsp;·&nbsp; [GitHub Scout](https://t.me/githubscoutai) &nbsp;·&nbsp; [Grok Plugins](https://github.com/xai-org/plugin-marketplace) &nbsp;·&nbsp; [YouTube](https://www.youtube.com/@unicodefawn)
+<p align="left">
+  <a href="https://x.com/unicodef1wn">X @unicodef1wn</a> &nbsp;·&nbsp;
+  <a href="https://t.me/unicodeunicode">Telegram @unicodeunicode</a> &nbsp;·&nbsp;
+  <a href="https://t.me/githubscoutai">GitHub Scout</a> &nbsp;·&nbsp;
+  <a href="https://github.com/xai-org/plugin-marketplace">Grok Plugins</a> &nbsp;·&nbsp;
+  <a href="https://www.youtube.com/@unicodefawn">YouTube</a>
+</p>
