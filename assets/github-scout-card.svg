@@ -1,0 +1,12 @@
+<svg width="440" height="180" viewBox="0 0 440 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="0.5" y="0.5" width="439" height="179" rx="16" fill="#FFFFFF" stroke="#EAEAEF"/>
+  <text x="24" y="40" fill="#111111" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="650" letter-spacing="-0.5">GitHub Scout</text>
+  <text x="24" y="66" fill="#4A4A52" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5">Finds rising GitHub gem repositories tailored to your taste.</text>
+  <text x="24" y="92" fill="#111111" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600">01 / Radar</text>
+  <text x="96" y="92" fill="#4A4A52" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">Trending repos matching your interests</text>
+  <text x="24" y="112" fill="#111111" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600">02 / Discovery</text>
+  <text x="122" y="112" fill="#4A4A52" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">Rate random repos to tune feed</text>
+  <line x1="24" y1="126" x2="416" y2="126" stroke="#EAEAEF"/>
+  <text x="24" y="154" fill="#86868B" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Telegram Bot</text>
+  <text x="416" y="154" text-anchor="end" fill="#2589FF" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500">Bot Link</text>
+</svg>
