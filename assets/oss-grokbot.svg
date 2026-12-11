@@ -1,6 +1,6 @@
 <svg width="790" height="46" viewBox="0 0 790 46" fill="none" xmlns="http://www.w3.org/2000/svg">
   <line x1="0" y1="0.5" x2="790" y2="0.5" stroke="#EAEAEF"/>
   <text x="0" y="29" fill="#111111" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600">grokbot-field-notes</text>
-  <text x="172" y="29" fill="#4A4A52" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5">Rules, playbooks, 69 bot roles, 24-page guide &amp; drop-in AGENTS.md from xAI Grok Bot's 72h build.</text>
+  <text x="166" y="29" fill="#4A4A52" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">Rules, playbooks, 69 bot roles, 24-page guide &amp; AGENTS.md from xAI Grok Bot's 72h build.</text>
   <line x1="0" y1="45.5" x2="790" y2="45.5" stroke="#EAEAEF"/>
 </svg>
